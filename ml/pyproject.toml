@@ -1,0 +1,22 @@
+[project]
+name = "fakeshield-ml"
+version = "0.1.0"
+description = "Romanian fake news detection — ML training"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "torch==2.2.2",
+    "torchvision==0.17.2",
+    "transformers==4.47.0",
+    "datasets",
+    "accelerate",
+    "scikit-learn",
+    "pandas",
+    "numpy<2",
+    "matplotlib",
+    "wordcloud",
+    "tqdm",
+    "seaborn>=0.13.2",
+    "scienceplots>=2.2.1",
+    "plotly>=6.8.0",
+    "kaleido>=1.3.0",
+]

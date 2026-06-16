@@ -1,0 +1,16 @@
+[
+  {
+    "alias":"mmbert",
+    "model":"jhu-clsp\/mmBERT-base",
+    "num_classes":3,
+    "text_strategy":"full_text",
+    "accuracy":0.6338,
+    "macro_f1":0.5508,
+    "weighted_f1":0.6358,
+    "f1_REAL":0.4122,
+    "f1_PARTIAL":0.4583,
+    "f1_FALS":0.7817,
+    "training_time_s":1549.1,
+    "status":"ok"
+  }
+]

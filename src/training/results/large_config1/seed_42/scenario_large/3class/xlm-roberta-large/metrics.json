@@ -1,0 +1,17 @@
+{
+  "test_loss": 0.9659925103187561,
+  "test_accuracy": 0.6338,
+  "test_macro_f1": 0.5699,
+  "test_weighted_f1": 0.6437,
+  "test_f1_real": 0.4493,
+  "test_f1_partial": 0.4903,
+  "test_f1_fals": 0.7702,
+  "test_runtime": 10.6526,
+  "test_samples_per_second": 39.99,
+  "test_steps_per_second": 10.045,
+  "epoch": 5.0,
+  "training_time_seconds": 1296.8,
+  "model_name": "xlm-roberta-large",
+  "num_classes": 3,
+  "text_strategy": "full_text"
+}

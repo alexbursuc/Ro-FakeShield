@@ -1,0 +1,7 @@
+alias,model,num_classes,text_strategy,accuracy,macro_f1,weighted_f1,f1_REAL,f1_PARTIAL,f1_FALS,training_time_s,status
+ro-bert,dumitrescustefan/bert-base-romanian-cased-v1,3,full_text,0.5775,0.5043,0.5949,0.381,0.3713,0.7606,303.5,ok
+ro-bert-2,readerbench/RoBERT-base,3,full_text,0.6174,0.5505,0.6319,0.4321,0.4417,0.7778,306.6,ok
+ro-bert-tweet,Iulian277/ro-bert-tweet,3,full_text,0.5939,0.518,0.6042,0.4378,0.3383,0.7778,306.2,ok
+xlm-roberta,xlm-roberta-base,3,full_text,0.6127,0.5605,0.6321,0.4686,0.4472,0.7657,363.0,ok
+mdeberta,microsoft/mdeberta-v3-base,3,full_text,0.6033,0.5515,0.6275,0.4286,0.4677,0.7583,764.8,ok
+mbert,bert-base-multilingual-cased,3,full_text,0.6103,0.5472,0.6271,0.4494,0.4138,0.7783,330.8,ok

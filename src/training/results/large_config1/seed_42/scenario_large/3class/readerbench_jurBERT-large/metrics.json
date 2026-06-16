@@ -1,0 +1,17 @@
+{
+  "test_loss": 1.1282914876937866,
+  "test_accuracy": 0.6385,
+  "test_macro_f1": 0.5496,
+  "test_weighted_f1": 0.6421,
+  "test_f1_real": 0.3393,
+  "test_f1_partial": 0.5338,
+  "test_f1_fals": 0.7756,
+  "test_runtime": 10.2597,
+  "test_samples_per_second": 41.522,
+  "test_steps_per_second": 10.429,
+  "epoch": 5.0,
+  "training_time_seconds": 1167.4,
+  "model_name": "readerbench/jurBERT-large",
+  "num_classes": 3,
+  "text_strategy": "full_text"
+}

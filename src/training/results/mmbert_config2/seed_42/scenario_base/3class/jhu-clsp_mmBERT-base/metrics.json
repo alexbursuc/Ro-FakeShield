@@ -1,0 +1,17 @@
+{
+  "test_loss": 1.8787622451782227,
+  "test_accuracy": 0.6338,
+  "test_macro_f1": 0.5508,
+  "test_weighted_f1": 0.6358,
+  "test_f1_real": 0.4122,
+  "test_f1_partial": 0.4583,
+  "test_f1_fals": 0.7817,
+  "test_runtime": 5.7545,
+  "test_samples_per_second": 74.029,
+  "test_steps_per_second": 9.384,
+  "epoch": 15.0,
+  "training_time_seconds": 1549.1,
+  "model_name": "jhu-clsp/mmBERT-base",
+  "num_classes": 3,
+  "text_strategy": "full_text"
+}

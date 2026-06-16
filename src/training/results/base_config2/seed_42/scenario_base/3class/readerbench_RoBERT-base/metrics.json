@@ -1,0 +1,17 @@
+{
+  "test_loss": 1.719509482383728,
+  "test_accuracy": 0.5962,
+  "test_macro_f1": 0.5133,
+  "test_weighted_f1": 0.6017,
+  "test_f1_real": 0.3676,
+  "test_f1_partial": 0.4198,
+  "test_f1_fals": 0.7526,
+  "test_runtime": 3.5922,
+  "test_samples_per_second": 118.591,
+  "test_steps_per_second": 7.516,
+  "epoch": 15.0,
+  "training_time_seconds": 941.8,
+  "model_name": "readerbench/RoBERT-base",
+  "num_classes": 3,
+  "text_strategy": "full_text"
+}

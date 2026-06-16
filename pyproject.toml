@@ -1,0 +1,19 @@
+[project]
+name = "fakeshield"
+version = "0.1.0"
+description = "Romanian fake news detection — scraping & preprocessing"
+requires-python = ">=3.13"
+dependencies = [
+    "requests",
+    "pandas",
+    "beautifulsoup4",
+    "lxml",
+    "advertools",
+    "tqdm",
+    "pyyaml",
+    "python-pptx>=1.0.2",
+]
+
+[tool.uv.workspace]
+members = []
+exclude = ["ml"]

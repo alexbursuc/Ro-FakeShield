@@ -1,0 +1,17 @@
+{
+  "test_loss": 0.8602185249328613,
+  "test_accuracy": 0.6291,
+  "test_macro_f1": 0.5725,
+  "test_weighted_f1": 0.6481,
+  "test_f1_real": 0.4578,
+  "test_f1_partial": 0.4781,
+  "test_f1_fals": 0.7816,
+  "test_runtime": 10.6355,
+  "test_samples_per_second": 40.055,
+  "test_steps_per_second": 10.061,
+  "epoch": 5.0,
+  "training_time_seconds": 1293.3,
+  "model_name": "microsoft/infoxlm-large",
+  "num_classes": 3,
+  "text_strategy": "full_text"
+}

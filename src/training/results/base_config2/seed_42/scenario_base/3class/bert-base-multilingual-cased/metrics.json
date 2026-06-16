@@ -1,0 +1,17 @@
+{
+  "test_loss": 1.1884593963623047,
+  "test_accuracy": 0.6127,
+  "test_macro_f1": 0.5467,
+  "test_weighted_f1": 0.6307,
+  "test_f1_real": 0.3919,
+  "test_f1_partial": 0.4812,
+  "test_f1_fals": 0.7671,
+  "test_runtime": 3.7348,
+  "test_samples_per_second": 114.064,
+  "test_steps_per_second": 7.229,
+  "epoch": 15.0,
+  "training_time_seconds": 1009.3,
+  "model_name": "bert-base-multilingual-cased",
+  "num_classes": 3,
+  "text_strategy": "full_text"
+}

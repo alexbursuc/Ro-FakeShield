@@ -1,0 +1,17 @@
+{
+  "test_loss": 2.4057693481445312,
+  "test_accuracy": 0.6009,
+  "test_macro_f1": 0.5006,
+  "test_weighted_f1": 0.5964,
+  "test_f1_real": 0.3699,
+  "test_f1_partial": 0.3602,
+  "test_f1_fals": 0.7717,
+  "test_runtime": 3.7707,
+  "test_samples_per_second": 112.975,
+  "test_steps_per_second": 7.16,
+  "epoch": 15.0,
+  "training_time_seconds": 943.4,
+  "model_name": "dumitrescustefan/bert-base-romanian-cased-v1",
+  "num_classes": 3,
+  "text_strategy": "full_text"
+}

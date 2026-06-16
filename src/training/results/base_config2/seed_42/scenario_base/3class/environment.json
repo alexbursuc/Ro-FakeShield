@@ -1,0 +1,29 @@
+{
+  "timestamp_utc": "2026-06-12T11:32:11+00:00",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+  "python": "3.12.13",
+  "hyperparams": {
+    "epochs": 15,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "effective_batch": 16,
+    "max_length": 512,
+    "lr": 1e-05,
+    "seed": 42,
+    "gradient_checkpointing": false
+  },
+  "versions": {
+    "torch": "2.10.0+cu128",
+    "transformers": "4.47.0",
+    "datasets": "4.8.5"
+  },
+  "cuda_available": true,
+  "gpu": "Tesla T4",
+  "gpu_vram_gb": 15.6,
+  "total_runtime_seconds": 1024.1,
+  "scenario": "base",
+  "num_classes": 3,
+  "models": [
+    "bert-base-multilingual-cased"
+  ]
+}

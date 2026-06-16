@@ -1,0 +1,17 @@
+{
+  "test_loss": 0.9369844794273376,
+  "test_accuracy": 0.6033,
+  "test_macro_f1": 0.5515,
+  "test_weighted_f1": 0.6275,
+  "test_f1_real": 0.4286,
+  "test_f1_partial": 0.4677,
+  "test_f1_fals": 0.7583,
+  "test_runtime": 10.5189,
+  "test_samples_per_second": 40.499,
+  "test_steps_per_second": 5.134,
+  "epoch": 5.0,
+  "training_time_seconds": 764.8,
+  "model_name": "microsoft/mdeberta-v3-base",
+  "num_classes": 3,
+  "text_strategy": "full_text"
+}

@@ -1,0 +1,28 @@
+{
+  "test_loss": 1.2895358800888062,
+  "test_accuracy": 0.615,
+  "test_macro_f1": 0.5125,
+  "test_weighted_f1": 0.6121,
+  "test_f1_real": 0.2975,
+  "test_f1_partial": 0.4793,
+  "test_f1_fals": 0.7607,
+  "test_runtime": 220.1144,
+  "test_samples_per_second": 1.935,
+  "test_steps_per_second": 0.245,
+  "epoch": 3.0,
+  "training_time_seconds": 11046.5,
+  "model_name": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+  "revision": "main",
+  "num_classes": 3,
+  "method": "qlora-4bit",
+  "lora_r": 16,
+  "lr": 0.0002,
+  "epochs": 3,
+  "max_length": 512,
+  "seed": 42,
+  "versions": {
+    "transformers": "4.51.3",
+    "peft": "0.19.1",
+    "torch": "2.10.0+cu128"
+  }
+}

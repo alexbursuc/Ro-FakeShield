@@ -1,0 +1,8 @@
+Statistică trunchiere la max_length=512 — 2842 articole folosite (text>500 char + etichetă mapată)
+==============================================================================
+        alias                                        model  median_tokeni  mean_tokeni  p90_tokeni  max_tokeni  peste_512  pct_trunchiat  incap_<= 512
+      ro-bert dumitrescustefan/bert-base-romanian-cased-v1            697          812        1435        4103       1987           69.9           855
+    ro-bert-2                      readerbench/RoBERT-base            858         1002        1771        5083       2301           81.0           541
+ro-bert-tweet                      Iulian277/ro-bert-tweet            697          812        1435        4103       1987           69.9           855
+  xlm-roberta                             xlm-roberta-base            857          999        1778        5127       2300           80.9           542
+        mbert                 bert-base-multilingual-cased           1005         1179        2096        5967       2483           87.4           359

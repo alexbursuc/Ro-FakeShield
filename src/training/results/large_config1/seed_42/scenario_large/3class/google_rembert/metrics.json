@@ -1,0 +1,17 @@
+{
+  "test_loss": 1.086045503616333,
+  "test_accuracy": 0.5704,
+  "test_macro_f1": 0.2422,
+  "test_weighted_f1": 0.4144,
+  "test_f1_real": 0.0,
+  "test_f1_partial": 0.0,
+  "test_f1_fals": 0.7265,
+  "test_runtime": 24.2789,
+  "test_samples_per_second": 17.546,
+  "test_steps_per_second": 4.407,
+  "epoch": 5.0,
+  "training_time_seconds": 2373.7,
+  "model_name": "google/rembert",
+  "num_classes": 3,
+  "text_strategy": "full_text"
+}

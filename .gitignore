@@ -1,0 +1,22 @@
+# medii virtuale
+.venv/
+.venv_ml/
+ml/.venv_ml/
+
+# cache Python
+__pycache__/
+*.pyc
+
+# editor / OS
+.idea/
+.vscode/
+.DS_Store
+
+# loguri si artefacte de rulare
+*.log
+logs/
+.ipynb_checkpoints/
+
+# rezultate de antrenare regenerate local
+src/training/results/
+*.zip

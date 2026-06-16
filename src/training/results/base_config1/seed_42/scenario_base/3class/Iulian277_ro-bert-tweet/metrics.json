@@ -1,0 +1,17 @@
+{
+  "test_loss": 0.9272183179855347,
+  "test_accuracy": 0.5939,
+  "test_macro_f1": 0.518,
+  "test_weighted_f1": 0.6042,
+  "test_f1_real": 0.4378,
+  "test_f1_partial": 0.3383,
+  "test_f1_fals": 0.7778,
+  "test_runtime": 3.495,
+  "test_samples_per_second": 121.888,
+  "test_steps_per_second": 7.725,
+  "epoch": 5.0,
+  "training_time_seconds": 306.2,
+  "model_name": "Iulian277/ro-bert-tweet",
+  "num_classes": 3,
+  "text_strategy": "full_text"
+}

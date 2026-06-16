@@ -1,0 +1,169 @@
+{
+  "log_history": [
+    {
+      "loss": 2.2538,
+      "grad_norm": 50.271888732910156,
+      "learning_rate": 0.00010526315789473685,
+      "epoch": 0.20161290322580644,
+      "step": 25
+    },
+    {
+      "loss": 1.5281,
+      "grad_norm": 68.2195816040039,
+      "learning_rate": 0.00019640718562874253,
+      "epoch": 0.4032258064516129,
+      "step": 50
+    },
+    {
+      "loss": 1.2588,
+      "grad_norm": 50.822513580322266,
+      "learning_rate": 0.000181437125748503,
+      "epoch": 0.6048387096774194,
+      "step": 75
+    },
+    {
+      "loss": 1.1165,
+      "grad_norm": 62.39553451538086,
+      "learning_rate": 0.00016646706586826348,
+      "epoch": 0.8064516129032258,
+      "step": 100
+    },
+    {
+      "eval_loss": 0.9441381692886353,
+      "eval_accuracy": 0.6447,
+      "eval_macro_f1": 0.5726,
+      "eval_weighted_f1": 0.6498,
+      "eval_f1_real": 0.4878,
+      "eval_f1_partial": 0.4292,
+      "eval_f1_fals": 0.8009,
+      "eval_runtime": 218.1828,
+      "eval_samples_per_second": 1.948,
+      "eval_steps_per_second": 0.247,
+      "epoch": 1.0,
+      "step": 124
+    },
+    {
+      "loss": 1.0806,
+      "grad_norm": 30.74358367919922,
+      "learning_rate": 0.00015149700598802396,
+      "epoch": 1.0080645161290323,
+      "step": 125
+    },
+    {
+      "loss": 0.86,
+      "grad_norm": 31.85256576538086,
+      "learning_rate": 0.00013652694610778444,
+      "epoch": 1.2096774193548387,
+      "step": 150
+    },
+    {
+      "loss": 0.8197,
+      "grad_norm": 27.52096176147461,
+      "learning_rate": 0.00012155688622754491,
+      "epoch": 1.4112903225806452,
+      "step": 175
+    },
+    {
+      "loss": 0.8407,
+      "grad_norm": 56.130741119384766,
+      "learning_rate": 0.00010658682634730539,
+      "epoch": 1.6129032258064515,
+      "step": 200
+    },
+    {
+      "loss": 0.8617,
+      "grad_norm": 14.193825721740723,
+      "learning_rate": 9.161676646706587e-05,
+      "epoch": 1.814516129032258,
+      "step": 225
+    },
+    {
+      "eval_loss": 0.8946021795272827,
+      "eval_accuracy": 0.6047,
+      "eval_macro_f1": 0.5316,
+      "eval_weighted_f1": 0.6165,
+      "eval_f1_real": 0.3238,
+      "eval_f1_partial": 0.5369,
+      "eval_f1_fals": 0.734,
+      "eval_runtime": 219.0412,
+      "eval_samples_per_second": 1.94,
+      "eval_steps_per_second": 0.247,
+      "epoch": 2.0,
+      "step": 248
+    },
+    {
+      "loss": 0.7839,
+      "grad_norm": 10.53557300567627,
+      "learning_rate": 7.664670658682636e-05,
+      "epoch": 2.0161290322580645,
+      "step": 250
+    },
+    {
+      "loss": 0.4857,
+      "grad_norm": 26.62226104736328,
+      "learning_rate": 6.167664670658683e-05,
+      "epoch": 2.217741935483871,
+      "step": 275
+    },
+    {
+      "loss": 0.4995,
+      "grad_norm": 30.866329193115234,
+      "learning_rate": 4.670658682634731e-05,
+      "epoch": 2.4193548387096775,
+      "step": 300
+    },
+    {
+      "loss": 0.4212,
+      "grad_norm": 12.133212089538574,
+      "learning_rate": 3.1736526946107784e-05,
+      "epoch": 2.620967741935484,
+      "step": 325
+    },
+    {
+      "loss": 0.3729,
+      "grad_norm": 25.525957107543945,
+      "learning_rate": 1.6766467065868263e-05,
+      "epoch": 2.8225806451612905,
+      "step": 350
+    },
+    {
+      "eval_loss": 1.092798113822937,
+      "eval_accuracy": 0.6447,
+      "eval_macro_f1": 0.581,
+      "eval_weighted_f1": 0.6508,
+      "eval_f1_real": 0.4793,
+      "eval_f1_partial": 0.4867,
+      "eval_f1_fals": 0.7768,
+      "eval_runtime": 219.3613,
+      "eval_samples_per_second": 1.937,
+      "eval_steps_per_second": 0.246,
+      "epoch": 3.0,
+      "step": 372
+    },
+    {
+      "train_runtime": 11045.9765,
+      "train_samples_per_second": 0.539,
+      "train_steps_per_second": 0.034,
+      "total_flos": 1.2832123370707354e+17,
+      "train_loss": 0.9073850108731177,
+      "epoch": 3.0,
+      "step": 372
+    },
+    {
+      "test_loss": 1.2895358800888062,
+      "test_accuracy": 0.615,
+      "test_macro_f1": 0.5125,
+      "test_weighted_f1": 0.6121,
+      "test_f1_real": 0.2975,
+      "test_f1_partial": 0.4793,
+      "test_f1_fals": 0.7607,
+      "test_runtime": 220.1144,
+      "test_samples_per_second": 1.935,
+      "test_steps_per_second": 0.245,
+      "epoch": 3.0,
+      "step": 372
+    }
+  ],
+  "best_metric": 0.581,
+  "best_model_checkpoint": "src/training/results/v2_llm/seed_42/3class/OpenLLM-Ro_RoLlama3.1-8b-Instruct/checkpoint/checkpoint-372"
+}

@@ -1,0 +1,2 @@
+alias,model,num_classes,text_strategy,accuracy,macro_f1,weighted_f1,f1_REAL,f1_PARTIAL,f1_FALS,training_time_s,status
+mmbert,jhu-clsp/mmBERT-base,3,full_text,0.6338,0.5508,0.6358,0.4122,0.4583,0.7817,1549.1,ok
